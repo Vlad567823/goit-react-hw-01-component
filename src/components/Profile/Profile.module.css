@@ -1,0 +1,19 @@
+.profile {
+  border: 1px solid #ccc;
+  padding: 20px;
+  border-radius: 8px;
+  margin-bottom: 20px;
+}
+
+.name {
+  font-size: 18px;
+  font-weight: bold;
+}
+
+.tag {
+  color: gray;
+}
+
+.location {
+  color: #666;
+}

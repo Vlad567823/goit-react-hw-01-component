@@ -1,0 +1,26 @@
+.statistics {
+  width: 300px;
+  margin: 0 auto;
+}
+
+.title {
+  text-align: center;
+}
+
+.stat-list {
+  display: flex;
+  list-style: none;
+  padding: 0;
+}
+
+.item {
+  flex: 1;
+}
+
+.label {
+  display: block;
+}
+
+.percentage {
+    font-weight: bold;
+}
